@@ -1,0 +1,148 @@
+{
+  "note": "Descriptions in this file were written by a person. They are NOT vision-model output. No vision-language model ran for this demo. ocr_text / ocr_lines are the saved output of a real RapidOCR (rapidocr-onnxruntime) run on Dec 15, 2026, in the workshop. The demo uses this saved OCR text by default; `python3 research.py --ocr \"question\"` re-runs OCR live.",
+  "images": [
+    {
+      "file": "festival-stage-map.png",
+      "caption": "Festival map with main stage, food street and first aid",
+      "description": "A festival map panel with a purple title band. A large stage shape in a bright orange colour sits on the right side, with rows of small dots for the audience below it. A green cross marks the first aid point on the right side of the map. A small entrance gate drawing sits at the bottom left corner.",
+      "ocr_text": "FESTIVAL\nMAP\nMAIN\n STAGE\nFOOD\nSTREET\nFIRST AID\nINFORMATION\nDESK\nENTRANCE GATE",
+      "ocr_lines": [
+        {
+          "text": "FESTIVAL",
+          "confidence": 0.9923
+        },
+        {
+          "text": "MAP",
+          "confidence": 0.9649
+        },
+        {
+          "text": "MAIN",
+          "confidence": 0.9924
+        },
+        {
+          "text": " STAGE",
+          "confidence": 0.9441
+        },
+        {
+          "text": "FOOD",
+          "confidence": 0.9981
+        },
+        {
+          "text": "STREET",
+          "confidence": 0.9926
+        },
+        {
+          "text": "FIRST AID",
+          "confidence": 0.9781
+        },
+        {
+          "text": "INFORMATION",
+          "confidence": 0.9926
+        },
+        {
+          "text": "DESK",
+          "confidence": 0.9943
+        },
+        {
+          "text": "ENTRANCE GATE",
+          "confidence": 0.9726
+        }
+      ],
+      "ocr_note": "RapidOCR run Dec 15, 2026; 10 lines read"
+    },
+    {
+      "file": "market-price-board.png",
+      "caption": "Market price board for fruit",
+      "description": "A price board with a brown wooden frame and a brown title band. Three round fruit drawings sit on the right side of the board: a yellow mango, a curved banana, and a green coconut. The price writing sits on a white background.",
+      "ocr_text": "MARKET\nPRICE\nBOARD\nMANGO 300 YEN\nBANANA 200\n YEN\nCOCONUT 450 YEN\nOPEN\n9:00 TO\n17:00",
+      "ocr_lines": [
+        {
+          "text": "MARKET",
+          "confidence": 0.9675
+        },
+        {
+          "text": "PRICE",
+          "confidence": 0.9855
+        },
+        {
+          "text": "BOARD",
+          "confidence": 0.9819
+        },
+        {
+          "text": "MANGO 300 YEN",
+          "confidence": 0.9443
+        },
+        {
+          "text": "BANANA 200",
+          "confidence": 0.96
+        },
+        {
+          "text": " YEN",
+          "confidence": 0.893
+        },
+        {
+          "text": "COCONUT 450 YEN",
+          "confidence": 0.9587
+        },
+        {
+          "text": "OPEN",
+          "confidence": 0.9991
+        },
+        {
+          "text": "9:00 TO",
+          "confidence": 0.9602
+        },
+        {
+          "text": "17:00",
+          "confidence": 0.999
+        }
+      ],
+      "ocr_note": "RapidOCR run Dec 15, 2026; 10 lines read"
+    },
+    {
+      "file": "lantern-workshop-poster.png",
+      "caption": "Lantern workshop poster for Saturday",
+      "description": "A workshop poster with a deep red title band. Four round paper lantern drawings hang in a row below the title band. Their colours are orange, pink, yellow and green. The writing below the lanterns sits on a cream background.",
+      "ocr_text": "LANTERN\nWORKSHOP\nSATURDAY\n14:00\nCOMMUNITY\nHALL\nBRING SCISSORS\n20 SEATS\nONLY",
+      "ocr_lines": [
+        {
+          "text": "LANTERN",
+          "confidence": 0.9939
+        },
+        {
+          "text": "WORKSHOP",
+          "confidence": 0.9894
+        },
+        {
+          "text": "SATURDAY",
+          "confidence": 0.9843
+        },
+        {
+          "text": "14:00",
+          "confidence": 0.9988
+        },
+        {
+          "text": "COMMUNITY",
+          "confidence": 0.9936
+        },
+        {
+          "text": "HALL",
+          "confidence": 0.9921
+        },
+        {
+          "text": "BRING SCISSORS",
+          "confidence": 0.9862
+        },
+        {
+          "text": "20 SEATS",
+          "confidence": 0.9818
+        },
+        {
+          "text": "ONLY",
+          "confidence": 0.9904
+        }
+      ],
+      "ocr_note": "RapidOCR run Dec 15, 2026; 9 lines read"
+    }
+  ]
+}
